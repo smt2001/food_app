@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#fce4ec"/>
+  <!-- plate -->
+  <ellipse cx="100" cy="155" rx="75" ry="18" fill="#f8bbd0"/>
+  <!-- cake slice -->
+  <path d="M55 150 L100 60 L145 150 Z" fill="#f48fb1"/>
+  <path d="M55 150 L100 60 L145 150" fill="none" stroke="#ad1457" stroke-width="3" stroke-linejoin="round"/>
+  <!-- layers -->
+  <path d="M72 120 L100 85 L128 120" stroke="#fff" stroke-width="6" fill="none"/>
+  <path d="M62 138 L100 108 L138 138" stroke="#fff" stroke-width="6" fill="none"/>
+  <!-- cherry -->
+  <circle cx="100" cy="55" r="10" fill="#c62828"/>
+  <path d="M100 45 Q105 35 115 33" stroke="#2e7d32" stroke-width="3" fill="none"/>
+  <!-- cream -->
+  <circle cx="85" cy="75" r="6" fill="#fff"/><circle cx="115" cy="75" r="6" fill="#fff"/>
+</svg>

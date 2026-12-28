@@ -1,0 +1,60 @@
+﻿{% extends 'food/base.html' %}
+{% block title %}سلة الطلبات{% endblock %}
+{% block content %}
+<div class="container py-4" style="max-width:800px;">
+    <h3 class="fw-bold mb-4"><i class="bi bi-cart3"></i> سلة الطلبات</h3>
+    {% if cart_items %}
+    <div class="card border-0 shadow-sm" style="border-radius:1rem;">
+        <div class="card-body p-0">
+            <table class="table align-middle mb-0">
+                <thead class="table-light"><tr>
+                    <th>الصنف</th><th>المطعم</th><th>السعر</th><th>الكمية</th><th>الإجمالي</th><th></th>
+                </tr></thead>
+                <tbody>
+                {% for ci in cart_items %}
+                <tr>
+                    <td class="fw-bold">{{ ci.item.name }}</td>
+                    <td>{{ ci.item.restaurant.name }}</td>
+                    <td>
+                        {% if ci.item.offer_price %}
+                        <span class="price">{{ ci.item.effective_price }} ج.س</span>
+                        <small class="text-muted text-decoration-line-through">{{ ci.item.price }}</small>
+                        {% else %}{{ ci.item.price }} ج.س{% endif %}
+                    </td>
+                    <td>
+                        <form method="post" action="{% url 'food:cart_update' ci.item.pk %}" class="d-flex gap-1">
+                            {% csrf_token %}
+                            <input type="number" name="qty" value="{{ ci.qty }}" min="0" class="form-control form-control-sm" style="width:70px;">
+                            <button class="btn btn-sm btn-outline-primary">تحديث</button>
+                        </form>
+                    </td>
+                    <td class="price">{{ ci.subtotal }} ج.س</td>
+                    <td>
+                        <form method="post" action="{% url 'food:cart_remove' ci.item.pk %}">
+                            {% csrf_token %}
+                            <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+                </tbody>
+                <tfoot><tr class="fw-bold fs-5">
+                    <td colspan="4" class="text-end p-3">الإجمالي:</td>
+                    <td class="price p-3">{{ total }} ج.س</td><td></td>
+                </tr></tfoot>
+            </table>
+        </div>
+    </div>
+    <div class="d-flex gap-2 mt-3">
+        <a href="{% url 'food:checkout' %}" class="btn btn-order btn-lg flex-grow-1"><i class="bi bi-check-circle"></i> إتمام الطلب</a>
+        <a href="{% url 'food:home' %}" class="btn btn-outline-secondary btn-lg">متابعة التسوق</a>
+    </div>
+    {% else %}
+    <div class="text-center py-5">
+        <i class="bi bi-cart-x" style="font-size:4rem;color:#ccc;"></i>
+        <p class="text-muted mt-3">سلتك فارغة</p>
+        <a href="{% url 'food:home' %}" class="btn btn-order">تصفح المطاعم</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

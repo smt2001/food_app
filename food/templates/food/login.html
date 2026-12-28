@@ -1,0 +1,28 @@
+﻿{% extends 'food/base.html' %}
+{% block title %}تسجيل الدخول{% endblock %}
+{% block content %}
+<div class="container py-5" style="max-width:440px;">
+    <div class="card border-0 shadow" style="border-radius:1rem;">
+        <div class="card-body p-4">
+            <h4 class="fw-bold text-center mb-4"><i class="bi bi-box-arrow-in-right"></i> تسجيل الدخول</h4>
+            <form method="post">
+                {% csrf_token %}
+                <div class="mb-3">
+                    <label class="form-label">اسم المستخدم</label>
+                    <input type="text" name="username" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">كلمة المرور</label>
+                    <input type="password" name="password" class="form-control" required>
+                </div>
+                <button class="btn btn-order w-100">دخول</button>
+            </form>
+            <hr>
+            <div class="d-grid gap-2">
+                <a href="{% url 'food:rider_register' %}" class="btn btn-outline-primary btn-sm">تسجيل سائق توصيل</a>
+                <a href="{% url 'food:owner_register' %}" class="btn btn-outline-success btn-sm">تسجيل مطعم جديد</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

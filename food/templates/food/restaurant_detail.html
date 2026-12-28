@@ -1,0 +1,66 @@
+﻿{% extends 'food/base.html' %}
+{% block title %}{{ restaurant.name }} — المنيو{% endblock %}
+{% block content %}
+<div class="container py-4">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{% url 'food:home' %}">الرئيسية</a></li>
+        <li class="breadcrumb-item active">{{ restaurant.name }}</li>
+    </ol></nav>
+
+    <div class="card border-0 shadow-sm mb-4" style="border-radius:1rem; overflow:hidden;">
+        <div class="row g-0">
+            <div class="col-md-4">
+                {% if restaurant.image %}<img src="{{ restaurant.image.url }}" class="w-100 h-100" style="object-fit:cover;min-height:200px;" alt="">
+                {% else %}<div style="height:100%;min-height:200px;background:linear-gradient(135deg,#ff6b35,#f7931e);display:flex;align-items:center;justify-content:center;"><i class="bi bi-shop" style="font-size:4rem;color:#fff;"></i></div>{% endif %}
+            </div>
+            <div class="col-md-8 p-4">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h2 class="fw-bold mb-1">{{ restaurant.name }}</h2>
+                        <p class="text-muted mb-1"><i class="bi bi-geo-alt"></i> {{ restaurant.address|default:'ود مدني، السودان' }}</p>
+                        <p class="text-muted mb-1"><i class="bi bi-telephone"></i> {{ restaurant.phone }}</p>
+                    </div>
+                    <span class="badge bg-warning text-dark fs-6"><i class="bi bi-star-fill"></i> {{ restaurant.rating }}</span>
+                </div>
+                <p class="mt-3">{{ restaurant.description }}</p>
+                <span class="badge {% if restaurant.is_open %}bg-success{% else %}bg-danger{% endif %} fs-6">
+                    {% if restaurant.is_open %}مفتوح الآن{% else %}مغلق{% endif %}
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <h4 class="fw-bold mb-3"><i class="bi bi-list-ul"></i> المنيو</h4>
+    <div class="row g-3">
+        {% for item in items %}
+        <div class="col-md-4 col-sm-6">
+            <div class="card item-card">
+                {% if item.image %}<img src="{{ item.image.url }}" alt="{{ item.name }}">
+                {% else %}<div style="height:140px;background:linear-gradient(135deg,#ffe8d6,#ffd8b8);display:flex;align-items:center;justify-content:center;"><i class="bi bi-cup-hot" style="font-size:2.5rem;color:#ff6b35;"></i></div>{% endif %}
+                <div class="card-body">
+                    <h6 class="fw-bold mb-1">{{ item.name }}</h6>
+                    {% if item.description %}<p class="text-muted small mb-2">{{ item.description|truncatewords:10 }}</p>{% endif %}
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span>
+                            {% if item.offer_price %}
+                            <span class="price fs-6">{{ item.offer_price }} ج.س</span>
+                            <small class="text-muted text-decoration-line-through">{{ item.price }}</small>
+                            <span class="badge bg-danger">خصم {{ item.discount_percent }}%</span>
+                            {% else %}
+                            <span class="price">{{ item.price }} ج.س</span>
+                            {% endif %}
+                        </span>
+                        <form method="post" action="{% url 'food:cart_add' item.pk %}">
+                            {% csrf_token %}
+                            <button class="btn btn-order btn-sm px-3"><i class="bi bi-plus-lg"></i> أضف</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center py-4 text-muted">لا توجد أصناف متاحة</div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

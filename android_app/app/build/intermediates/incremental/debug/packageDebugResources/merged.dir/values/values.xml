@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">توصيلنا</string>
+    <style name="Theme.Tawsilna" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#ff6b35</item>
+        <item name="colorPrimaryDark">#2b2d42</item>
+        <item name="colorAccent">#f7931e</item>
+        <item name="android:statusBarColor">#2b2d42</item>
+    </style>
+</resources>

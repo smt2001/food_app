@@ -1,0 +1,161 @@
+﻿{% extends 'food/base.html' %}
+{% block title %}تتبع الطلب #{{ order.pk }}{% endblock %}
+{% block content %}
+<div class="container py-4" style="max-width:640px;">
+    <h3 class="fw-bold mb-4"><i class="bi bi-bicycle"></i> تتبع الطلب #{{ order.pk }}</h3>
+
+    <div class="card border-0 shadow-sm mb-4" style="border-radius:1rem;">
+        <div class="card-body" id="timeline">
+            <div class="timeline-step" data-step="0">
+                <div class="timeline-dot"></div><div><strong>تم استلام الطلب</strong><br><small class="text-muted">{{ order.created_at|date:"d/m/Y H:i" }}</small></div>
+            </div>
+            <div class="timeline-step" data-step="1">
+                <div class="timeline-dot"></div><div><strong>تأكيد المطعم</strong></div>
+            </div>
+            <div class="timeline-step" data-step="2">
+                <div class="timeline-dot"></div><div><strong>جاري التحضير</strong></div>
+            </div>
+            <div class="timeline-step" data-step="3">
+                <div class="timeline-dot"></div><div><strong>في الطريق إليك</strong><br><small class="text-muted" id="riderInfo">{% if order.rider %}السائق: {{ order.rider.name }}{% endif %}</small></div>
+            </div>
+            <div class="timeline-step" data-step="-2" id="riderContactStep">
+                <div class="timeline-dot" style="background:#25D366;"></div>
+                <div>
+                    <strong>تواصل مع السائق</strong>
+                    <div class="mt-2" id="riderContactBox">
+                        {% if rider_whatsapp or rider_phone %}
+                            {% if rider_whatsapp %}
+                            <a href="{{ rider_whatsapp }}" target="_blank" class="btn btn-success btn-sm">
+                                <i class="bi bi-whatsapp"></i> واتساب — {{ order.rider.name }}
+                            </a>
+                            {% endif %}
+                            {% if rider_phone %}
+                            <a href="tel:{{ rider_phone }}" class="btn btn-outline-primary btn-sm">
+                                <i class="bi bi-telephone"></i> اتصال
+                            </a>
+                            <small class="text-muted d-block mt-1">{{ rider_phone }}</small>
+                            {% endif %}
+                        {% else %}
+                            <small class="text-muted">سيظهر رقم السائق هنا عند قبوله الطلب</small>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-step" data-step="4">
+                <div class="timeline-dot"></div><div><strong>تم التوصيل</strong></div>
+            </div>
+            <div class="timeline-step d-none" data-step="-1" id="cancelledStep">
+                <div class="timeline-dot" style="background:#e03131;"></div><div><strong class="text-danger">تم إلغاء الطلب</strong></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm mb-4" style="border-radius:1rem;">
+        <div class="card-body">
+            <h5 class="fw-bold mb-3">تفاصيل الطلب</h5>
+            <table class="table table-sm">
+                <tr><th>المطعم</th><td>{{ order.restaurant.name }}</td></tr>
+                <tr><th>الحالة</th><td><span class="badge status-badge" id="statusBadge">{{ order.get_status_display }}</span></td></tr>
+                <tr><th>الدفع</th><td>{{ order.get_payment_method_display }}</td></tr>
+                <tr><th>العنوان</th><td>{{ order.address }}</td></tr>
+            </table>
+            <hr>
+            {% for item in order.items.all %}
+            <div class="d-flex justify-content-between py-1">
+                <span>{{ item.quantity }}× {{ item.menu_item.name }}</span>
+                <span>{{ item.subtotal }} ج.س</span>
+            </div>
+            {% endfor %}
+            <hr>
+            <div class="d-flex justify-content-between fw-bold">
+                <span>الإجمالي + التوصيل</span>
+                <span class="price">{{ order.total }} + {{ order.delivery_fee }} = {{ order.total|add:order.delivery_fee }} ج.س</span>
+            </div>
+        </div>
+    </div>
+
+    <a href="{% url 'food:home' %}" class="btn btn-outline-secondary">طلب جديد</a>
+</div>
+<script>
+(function () {
+    var STATUS_STEP = {
+        pending: 0, confirmed: 1, preparing: 2,
+        out_for_delivery: 3, delivered: 4, cancelled: -1
+    };
+    var STATUS_CLASS = {
+        pending: 'bg-warning text-dark', confirmed: 'bg-info text-dark',
+        preparing: 'bg-primary', out_for_delivery: 'bg-warning text-dark',
+        delivered: 'bg-success', cancelled: 'bg-danger'
+    };
+    var url = "{% url 'food:order_status' order.pk %}";
+    var badge = document.getElementById('statusBadge');
+    var riderInfo = document.getElementById('riderInfo');
+    var contactBox = document.getElementById('riderContactBox');
+    var current = '{{ order.status }}';
+    var timer = null;
+
+    function applyStatus(data) {
+        if (!data) return;
+        current = data.status;
+        badge.textContent = data.status_display;
+        badge.className = 'badge status-badge ' + (STATUS_CLASS[data.status] || 'bg-primary');
+
+        var step = STATUS_STEP[data.status];
+        var hasRider = data.status === 'out_for_delivery' || data.status === 'delivered';
+        document.querySelectorAll('#timeline .timeline-step').forEach(function (el) {
+            var s = parseInt(el.getAttribute('data-step'), 10);
+            if (s === -2) {
+                el.classList.toggle('active', hasRider);
+            } else {
+                el.classList.toggle('active', step >= 0 && s >= 0 && s <= step);
+            }
+            el.classList.toggle('d-none', s === -1 && data.status !== 'cancelled');
+        });
+        if (data.rider_name) riderInfo.textContent = 'السائق: ' + data.rider_name;
+        if ((data.rider_whatsapp || data.rider_phone) && contactBox && !contactBox.querySelector('a')) {
+            var name = data.rider_name || 'السائق';
+            var html = '';
+            if (data.rider_whatsapp) {
+                html += '<a href="' + data.rider_whatsapp + '" target="_blank" class="btn btn-success btn-sm">' +
+                        '<i class="bi bi-whatsapp"></i> واتساب — ' + name + '</a> ';
+            }
+            if (data.rider_phone) {
+                html += '<a href="tel:' + data.rider_phone + '" class="btn btn-outline-primary btn-sm">' +
+                        '<i class="bi bi-telephone"></i> اتصال</a>' +
+                        '<small class="text-muted d-block mt-1">' + data.rider_phone + '</small>';
+            }
+            contactBox.innerHTML = html;
+        }
+
+        if (data.status === 'delivered' || data.status === 'cancelled') {
+            clearInterval(timer);
+        }
+    }
+
+    function poll() {
+        fetch(url, {headers: {'X-Requested-With': 'XMLHttpRequest'}})
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(applyStatus)
+            .catch(function () {});
+    }
+
+    // تطبيق الحالة الابتدائية ثم التحديث كل 5 ثواني
+    badge.className = 'badge status-badge ' + (STATUS_CLASS[current] || 'bg-primary');
+    if (current === 'delivered' || current === 'cancelled') {
+        var hasRider0 = current === 'out_for_delivery' || current === 'delivered';
+        document.querySelectorAll('#timeline .timeline-step').forEach(function (el) {
+            var s = parseInt(el.getAttribute('data-step'), 10);
+            if (s === -2) {
+                el.classList.toggle('active', hasRider0);
+            } else {
+                el.classList.toggle('active', s === -1 ? current === 'cancelled' : s <= STATUS_STEP[current]);
+            }
+            el.classList.toggle('d-none', s === -1 && current !== 'cancelled');
+        });
+    } else {
+        poll();
+        timer = setInterval(poll, 5000);
+    }
+})();
+</script>
+{% endblock %}

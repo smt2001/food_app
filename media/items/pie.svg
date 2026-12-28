@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#fff3e0"/>
+  <!-- plate -->
+  <ellipse cx="100" cy="155" rx="75" ry="18" fill="#ffe0b2"/>
+  <!-- pie -->
+  <path d="M50 150 L100 70 L150 150 Z" fill="#ffb74d"/>
+  <path d="M50 150 L100 70 L150 150" fill="none" stroke="#e65100" stroke-width="4" stroke-linejoin="round"/>
+  <!-- filling -->
+  <path d="M65 135 L100 90 L135 135" fill="#8d6e63"/>
+  <!-- lattice -->
+  <path d="M75 115 L125 140 M125 115 L75 140" stroke="#ffe0b2" stroke-width="6"/>
+  <!-- steam -->
+  <path d="M85 55 Q80 45 85 35 M100 55 Q95 45 100 35 M115 55 Q110 45 115 35" stroke="#bdbdbd" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,87 @@
+{% extends 'food/base.html' %}
+{% block title %}لوحة تحكم الموقع{% endblock %}
+{% block content %}
+<div class="container py-4">
+    <h3 class="fw-bold mb-4"><i class="bi bi-shield-lock"></i> لوحة تحكم الموقع</h3>
+
+    <h5 class="fw-bold mt-4"><i class="bi bi-shop"></i> المطاعم ({{ restaurants.count }})</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle bg-white shadow-sm">
+            <thead class="table-dark">
+                <tr><th>المطعم</th><th>الأصناف</th><th>الطلبات</th><th>الحالة</th><th></th></tr>
+            </thead>
+            <tbody>
+            {% for r in restaurants %}
+                <tr>
+                    <td class="fw-bold">{{ r.name }}</td>
+                    <td>{{ r.items.count }}</td>
+                    <td>{{ r.orders.count }}</td>
+                    <td>
+                        {% if r.is_open %}<span class="badge bg-success">مفتوح</span>
+                        {% else %}<span class="badge bg-secondary">مغلق</span>{% endif %}
+                    </td>
+                    <td>
+                        <div class="d-flex gap-1">
+                            <form method="post" action="{% url 'food:admin_toggle_restaurant' r.pk %}">
+                                {% csrf_token %}
+                                {% if r.is_open %}
+                                <button class="btn btn-sm btn-outline-warning" title="إغلاق المطعم"><i class="bi bi-pause-circle"></i> إغلاق</button>
+                                {% else %}
+                                <button class="btn btn-sm btn-outline-success" title="فتح المطعم"><i class="bi bi-play-circle"></i> فتح</button>
+                                {% endif %}
+                            </form>
+                            <form method="post" action="{% url 'food:admin_delete_restaurant' r.pk %}" onsubmit="return confirm('حذف المطعم {{ r.name }} وكل طلباته وأصنافه؟ لا يمكن التراجع!')">
+                                {% csrf_token %}
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> حذف</button>
+                            </form>
+                        </div>
+                    </td>
+                </tr>
+            {% empty %}
+                <tr><td colspan="5" class="text-center text-muted">لا توجد مطاعم</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h5 class="fw-bold mt-5"><i class="bi bi-bicycle"></i> السائقون ({{ riders.count }})</h5>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle bg-white shadow-sm">
+            <thead class="table-dark">
+                <tr><th>الاسم</th><th>الهاتف</th><th>المركبة</th><th>متاح</th><th></th></tr>
+            </thead>
+            <tbody>
+            {% for r in riders %}
+                <tr>
+                    <td class="fw-bold">{{ r.name }}</td>
+                    <td>{{ r.phone }}</td>
+                    <td>{{ r.get_vehicle_type_display }}</td>
+                    <td>
+                        {% if r.is_available %}<span class="badge bg-success">متاح</span>
+                        {% else %}<span class="badge bg-secondary">غير متاح</span>{% endif %}
+                    </td>
+                    <td>
+                        <div class="d-flex gap-1">
+                            <form method="post" action="{% url 'food:admin_toggle_rider' r.pk %}">
+                                {% csrf_token %}
+                                {% if r.is_available %}
+                                <button class="btn btn-sm btn-outline-warning" title="تعطيل السائق"><i class="bi bi-pause-circle"></i> تعطيل</button>
+                                {% else %}
+                                <button class="btn btn-sm btn-outline-success" title="تفعيل السائق"><i class="bi bi-play-circle"></i> تفعيل</button>
+                                {% endif %}
+                            </form>
+                            <form method="post" action="{% url 'food:admin_delete_rider' r.pk %}" onsubmit="return confirm('حذف السائق {{ r.name }}؟')">
+                                {% csrf_token %}
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> حذف</button>
+                            </form>
+                        </div>
+                    </td>
+                </tr>
+            {% empty %}
+                <tr><td colspan="5" class="text-center text-muted">لا يوجد سائقون</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

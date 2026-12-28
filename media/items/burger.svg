@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#fff3e0"/>
+  <ellipse cx="100" cy="170" rx="70" ry="10" fill="#e0e0e0"/>
+  <!-- top bun -->
+  <path d="M55 100 Q55 55 100 55 Q145 55 145 100 Z" fill="#e8a33d"/>
+  <circle cx="75" cy="75" r="4" fill="#fff" opacity=".5"/><circle cx="100" cy="68" r="4" fill="#fff" opacity=".5"/><circle cx="125" cy="75" r="4" fill="#fff" opacity=".5"/>
+  <!-- lettuce -->
+  <path d="M50 105 Q60 95 70 105 Q80 95 90 105 Q100 95 110 105 Q120 95 130 105 Q140 95 150 105 L150 112 L50 112 Z" fill="#7cb342"/>
+  <!-- cheese -->
+  <path d="M55 112 L145 112 L140 125 Q100 132 60 125 Z" fill="#ffd54f"/>
+  <!-- patty -->
+  <rect x="55" y="125" width="90" height="18" rx="8" fill="#6d4c41"/>
+  <!-- bottom bun -->
+  <path d="M55 143 Q55 160 100 160 Q145 160 145 143 Z" fill="#e8a33d"/>
+</svg>

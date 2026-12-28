@@ -1,0 +1,176 @@
+{% extends 'food/base.html' %}
+{% block title %}المساعد الذكي{% endblock %}
+{% block content %}
+<div class="container py-4" style="max-width:860px;">
+    <div class="card border-0 shadow overflow-hidden" style="border-radius:1.25rem;">
+        <!-- Header -->
+        <div class="p-4 text-white" style="background:linear-gradient(135deg,#2b2d42,#ff6b35);">
+            <div class="d-flex align-items-center gap-3">
+                <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;font-size:1.8rem;">
+                    <i class="bi bi-robot"></i>
+                </div>
+                <div>
+                    <h4 class="fw-bold mb-0">مساعد توصيلنا الذكي</h4>
+                    <small class="opacity-75"><i class="bi bi-circle-fill text-success" style="font-size:.5rem;"></i> متصل — يحلل طلبات الزباين لحظياً</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat area -->
+        <div id="chatBox" class="p-3" style="height:420px;overflow-y:auto;background:#faf7f2;">
+            <div class="d-flex gap-2 mb-3">
+                <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center flex-shrink-0" style="width:38px;height:38px;"><i class="bi bi-robot"></i></div>
+                <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width:80%;border-radius:1rem 1rem 1rem 0 !important;">
+                    أهلاً بيك! أنا مساعدك الذكي 🍔<br>
+                    اسألني عن أكثر الأكلات طلباً، أسرع توصيل، أفضل المطاعم، العروض والخصومات، أو أي نوع أكل نفسك فيه.
+                </div>
+            </div>
+        </div>
+
+        <!-- Suggestions -->
+        <div class="px-3 pb-2 d-flex flex-wrap gap-2" id="suggestions">
+            {% for s in suggestions %}
+            <button class="btn btn-sm btn-outline-secondary rounded-pill suggestion-chip">{{ s }}</button>
+            {% endfor %}
+        </div>
+
+        <!-- Input -->
+        <div class="p-3 border-top" style="background:#fff;">
+            <form id="askForm" class="ai-search-wrap">
+                {% csrf_token %}
+                <div class="ai-search-inner">
+                    <i class="bi bi-stars ai-search-icon"></i>
+                    <input type="text" id="questionInput" placeholder="اسألني... مثال: إيه أكثر حاجة بتتطلب؟" autocomplete="off">
+                    <button type="submit" class="ai-send-btn"><i class="bi bi-send-fill"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+.msg-user { display:flex; gap:2px; justify-content:flex-end; margin-bottom:.75rem; }
+.msg-user .bubble { background:linear-gradient(135deg,#ff6b35,#f7931e); color:#fff; padding:.7rem 1rem; border-radius:1rem 1rem 0 1rem; max-width:80%; }
+.msg-ai { display:flex; gap:2px; margin-bottom:.75rem; }
+.msg-ai .avatar { width:34px;height:34px;border-radius:50%;background:#ffe8d6;color:#ff6b35;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+.msg-ai .bubble { background:#fff; padding:.7rem 1rem; border-radius:1rem 1rem 1rem 0; max-width:80%; box-shadow:0 2px 8px rgba(0,0,0,.06); white-space:pre-line; }
+.ai-card { border:1px solid #eee; border-radius:.75rem; overflow:hidden; margin-top:.5rem; font-size:.85rem; }
+.ai-card img { width:100%; height:90px; object-fit:cover; }
+.ai-search-wrap { margin:0; }
+.ai-search-inner {
+    display:flex; align-items:center; gap:.5rem;
+    background:#f6f3ee; border:2px solid transparent; border-radius:2rem;
+    padding:.4rem .4rem .4rem 1rem;
+    background-image:linear-gradient(#f6f3ee,#f6f3ee),linear-gradient(135deg,#ff6b35,#f7931e,#ffb347);
+    background-origin:border-box; background-clip:padding-box,border-box;
+    transition:box-shadow .3s, transform .2s;
+}
+.ai-search-inner:focus-within { box-shadow:0 0 0 4px rgba(255,107,53,.15), 0 8px 20px rgba(255,107,53,.2); transform:translateY(-2px); }
+.ai-search-icon { color:#ff6b35; font-size:1.2rem; }
+#questionInput { flex:1; border:none; background:transparent; outline:none; font-size:1rem; padding:.6rem 0; color:#2b2d42; }
+#questionInput::placeholder { color:#a89f94; }
+.ai-send-btn {
+    width:46px; height:46px; border-radius:50%; border:none; flex-shrink:0;
+    background:linear-gradient(135deg,#ff6b35,#f7931e); color:#fff; font-size:1.1rem;
+    display:flex; align-items:center; justify-content:center;
+    transition:transform .2s, box-shadow .2s;
+}
+.ai-send-btn:hover { transform:scale(1.08); box-shadow:0 4px 12px rgba(255,107,53,.4); }
+.typing { display:inline-block; }
+.typing span { animation: blink 1.4s infinite both; }
+.typing span:nth-child(2){animation-delay:.2s} .typing span:nth-child(3){animation-delay:.4s}
+@keyframes blink { 0%,80%,100%{opacity:.2} 40%{opacity:1} }
+</style>
+
+<script>
+const chatBox = document.getElementById('chatBox');
+const askForm = document.getElementById('askForm');
+const input = document.getElementById('questionInput');
+const suggBox = document.getElementById('suggestions');
+const csrf = document.querySelector('[name=csrfmiddlewaretoken]').value;
+
+function scrollBottom(){ chatBox.scrollTop = chatBox.scrollHeight; }
+
+function addUserMsg(text){
+    chatBox.insertAdjacentHTML('beforeend',
+        `<div class="msg-user"><div class="bubble">${escapeHtml(text)}</div></div>`);
+    scrollBottom();
+}
+
+function addAiMsg(html){
+    chatBox.insertAdjacentHTML('beforeend',
+        `<div class="msg-ai"><div class="avatar"><i class="bi bi-robot"></i></div><div class="bubble">${html}</div></div>`);
+    scrollBottom();
+}
+
+function escapeHtml(s){ return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function cardHtml(c){
+    if(c.type === 'item'){
+        return `<div class="ai-card">
+            ${c.image ? `<img src="${c.image}">` : ''}
+            <div class="p-2">
+                <div class="fw-bold">${escapeHtml(c.name)}</div>
+                <div class="text-muted">${escapeHtml(c.restaurant)} ${c.extra ? '• '+escapeHtml(c.extra) : ''}</div>
+                <div class="d-flex justify-content-between align-items-center mt-1">
+                    <span class="price">${c.price} ج.س</span>
+                    <a href="/restaurant/${c.restaurant_id}/" class="btn btn-sm btn-order">اطلب</a>
+                </div>
+            </div></div>`;
+    }
+    return `<div class="ai-card">
+        ${c.image ? `<img src="${c.image}">` : ''}
+        <div class="p-2">
+            <div class="fw-bold">${escapeHtml(c.name)} <span class="badge bg-warning text-dark">★ ${c.rating}</span></div>
+            <div class="text-muted">${escapeHtml(c.address||'')} ${c.extra ? '• '+escapeHtml(c.extra) : ''}</div>
+            <a href="/restaurant/${c.restaurant_id}/" class="btn btn-sm btn-order mt-1">شوف المنيو</a>
+        </div></div>`;
+}
+
+function renderSuggestions(list){
+    suggBox.innerHTML = '';
+    (list||[]).forEach(s => {
+        const b = document.createElement('button');
+        b.className = 'btn btn-sm btn-outline-secondary rounded-pill suggestion-chip';
+        b.textContent = s;
+        b.onclick = () => ask(s);
+        suggBox.appendChild(b);
+    });
+}
+
+async function ask(question){
+    if(!question.trim()) return;
+    addUserMsg(question);
+    input.value = '';
+    const typingId = 'typing-' + Date.now();
+    chatBox.insertAdjacentHTML('beforeend',
+        `<div class="msg-ai" id="${typingId}"><div class="avatar"><i class="bi bi-robot"></i></div>
+         <div class="bubble typing"><span>●</span><span>●</span><span>●</span></div></div>`);
+    scrollBottom();
+    try{
+        const res = await fetch('/ai/ask/', {
+            method:'POST',
+            headers:{'Content-Type':'application/json','X-CSRFToken':csrf},
+            body: JSON.stringify({question})
+        });
+        const data = await res.json();
+        document.getElementById(typingId).remove();
+        let html = escapeHtml(data.reply||'');
+        if(data.cards && data.cards.length){
+            html += '<div class="row g-2 mt-1">' + data.cards.map(c =>
+                `<div class="col-6 col-md-4">${cardHtml(c)}</div>`).join('') + '</div>';
+        }
+        addAiMsg(html);
+        renderSuggestions(data.suggestions);
+    }catch(e){
+        document.getElementById(typingId)?.remove();
+        addAiMsg('حصل خطأ، حاول تاني 🙏');
+    }
+}
+
+askForm.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
+suggBox.addEventListener('click', e => {
+    if(e.target.classList.contains('suggestion-chip')) ask(e.target.textContent);
+});
+</script>
+{% endblock %}
