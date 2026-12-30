@@ -1,0 +1,1866 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$X06cquUX4tiXtp6gkrRO2N$LTlAVlpNapjE+0bMFWAfMK8AAUot1ORMxe90LV1/u/4=",
+    "last_login": "2026-12-27T11:29:08.733Z",
+    "is_superuser": false,
+    "username": "Abc123_",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-27T11:29:07.749Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$GA84aqVDZTNwVnrvptlCh8$bAVJypRowMQac8Pnce3PoS+MFlkqMAhbcv8AyAEHM7k=",
+    "last_login": "2026-12-29T12:07:33.608Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@food.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-27T12:40:10.943Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$xjJroUKKgZskqsHEibFrU3$2M0WuAo7Xh7JRDcoQPEB+Qxf69p8Tn52UGkJMMG8NtE=",
+    "last_login": "2026-12-29T08:12:24.970Z",
+    "is_superuser": false,
+    "username": "_1Bob",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-27T12:52:03.684Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$a5tA9JUP61ZnPUcDzljTzg$WN0gosgNCS20ffeGsl4KiZ2YoZOMs6KybQ4Pf4PNb5c=",
+    "last_login": "2026-12-27T15:54:21.116Z",
+    "is_superuser": false,
+    "username": "Abas123@",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-27T15:54:19.953Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$IG24Avcr7bOu8wYwDowXZ9$zVpV+BsPRNnsbEyAZem/t7CPPJw+yF7dQyOfTEWo4Hc=",
+    "last_login": "2026-12-27T15:56:13.572Z",
+    "is_superuser": false,
+    "username": "Alaa",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-27T15:56:12.174Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$ASNMRN244hF2woDsoBa0ra$N/s38zNckdxyGdoD1VbIKyFwnolH/0iZOsbLvvT30K4=",
+    "last_login": "2026-12-28T14:21:34.206Z",
+    "is_superuser": false,
+    "username": "bob",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-28T14:21:32.755Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$yaCm6Jf9Qk59uaMWJMmpAs$Zy+BQ9VnCZvYKaE1z5kspU0dHqhDX6A7vCj2Q4Thapg=",
+    "last_login": "2026-12-28T14:41:26.598Z",
+    "is_superuser": false,
+    "username": "Ali",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-28T14:41:25.542Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$rHAAoGunLCkVwbfrglc9DM$kNnXAkai6JIqTq6vkyF/vqlNjbGOgPgb39VOVbnnGDc=",
+    "last_login": "2026-12-29T09:06:24.155Z",
+    "is_superuser": false,
+    "username": "Hassan",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T09:06:21.784Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$7ItFaBy2irn1dQObUGrDyM$SkIk8Sv6nCAf1OFLZXCZuKq9rEJ3ysrRbhypvHPiyew=",
+    "last_login": "2026-12-29T09:07:02.013Z",
+    "is_superuser": false,
+    "username": "Hasko",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T09:07:01.010Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$7KYNplHAlNqMgYfkakrhVG$QR3ZR8ePd0vyhtuDqDghEhLM+VP2BW72cfDSTrDxA7Q=",
+    "last_login": "2026-12-29T09:07:35.901Z",
+    "is_superuser": false,
+    "username": "Hasko1",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T09:07:33.986Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$bafvJoIsg78YpoUXpKS6Lp$K6381rAmz/ZHoAvY4umTcaZbTk3S8e3UFxh5DmtGbqY=",
+    "last_login": "2026-12-29T09:24:58.004Z",
+    "is_superuser": false,
+    "username": "حسن",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T09:24:56.723Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$BQiMITR15TyIm2CUrUiCK5$Zu4g+a5lHSzmaTbuvdo0XXa2XPksQs45+NkFQGzlfCk=",
+    "last_login": "2026-12-29T12:12:03.969Z",
+    "is_superuser": false,
+    "username": "علاوي",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T12:12:01.902Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$CHmEYbX0nUAWAVKvBLx9HJ$7SwPPRoGZ5nHHNOTRD72n1R96MokRy7dw5NJ4JpbNAE=",
+    "last_login": "2026-12-29T12:13:50.659Z",
+    "is_superuser": false,
+    "username": "@ahmed123",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T12:13:49.435Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$CmIlpcuPveNDAkWla5hTRJ$Guh8XdZ3TXrNFzt/NC1MvdwL6RjZR80toqGYbVOnIB8=",
+    "last_login": "2026-12-29T12:26:57.137Z",
+    "is_superuser": false,
+    "username": "Alawy123@",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T12:26:56.173Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 14,
+  "fields": {
+    "owner": null,
+    "name": "مطعم أسيل",
+    "description": "فطائر شامية طازجة على الفحم — فطائر شامية في ود مدني",
+    "image": "restaurants/cuisine_14.jpg",
+    "phone": "091111111",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.1",
+    "created_at": "2026-12-27T13:08:44.170Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 15,
+  "fields": {
+    "owner": null,
+    "name": "مطعم هيما كرسبي",
+    "description": "كرسبي ووجبات سريعة شهية — وجبات سريعة في ود مدني",
+    "image": "restaurants/cuisine_15.jpg",
+    "phone": "091222222",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.2",
+    "created_at": "2026-12-27T13:08:50.580Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 16,
+  "fields": {
+    "owner": null,
+    "name": "مطعم واو بيتزا",
+    "description": "بيتزا إيطالية أصلية — بيتزا في ود مدني",
+    "image": "restaurants/cuisine_16.jpg",
+    "phone": "091333333",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.3",
+    "created_at": "2026-12-27T13:08:53.383Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 17,
+  "fields": {
+    "owner": null,
+    "name": "مطعم كتاكي",
+    "description": "ساندويتشات ووجبات أطفال — ساندويتشات في ود مدني",
+    "image": "restaurants/cuisine_17.jpg",
+    "phone": "091444444",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.4",
+    "created_at": "2026-12-27T13:08:54.774Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 18,
+  "fields": {
+    "owner": null,
+    "name": "مطعم شاورما دونا",
+    "description": "أشهر الشاورما في المدينة — شاورما في ود مدني",
+    "image": "restaurants/cuisine_18.jpg",
+    "phone": "091555555",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.5",
+    "created_at": "2026-12-27T13:08:57.280Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 19,
+  "fields": {
+    "owner": null,
+    "name": "مطعم بيج بوي",
+    "description": "مشويات ومشاوي فاخرة — مشويات في ود مدني",
+    "image": "restaurants/cuisine_19.jpg",
+    "phone": "091666666",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.6",
+    "created_at": "2026-12-27T13:08:59.402Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 20,
+  "fields": {
+    "owner": null,
+    "name": "مطعم دكتور برقر",
+    "description": "برقر فاخر بأنواع متعددة — برقر في ود مدني",
+    "image": "restaurants/cuisine_20.jpg",
+    "phone": "091777777",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.7",
+    "created_at": "2026-12-27T13:09:01.344Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 21,
+  "fields": {
+    "owner": null,
+    "name": "مطعم مايسترو",
+    "description": "رولهات ووجبات إيطالية — رولهات في ود مدني",
+    "image": "restaurants/cuisine_21.jpg",
+    "phone": "091888888",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.8",
+    "created_at": "2026-12-27T13:09:02.902Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 22,
+  "fields": {
+    "owner": null,
+    "name": "عصائر شلتوت",
+    "description": "عصائر طازجة وحلويات — عصائر في ود مدني",
+    "image": "restaurants/cuisine_22.jpg",
+    "phone": "091999999",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.9",
+    "created_at": "2026-12-27T13:09:06.359Z"
+  }
+},
+{
+  "model": "food.restaurant",
+  "pk": 23,
+  "fields": {
+    "owner": null,
+    "name": "مطعم دكتور فول",
+    "description": "فول ومشويات شرقية — فول في ود مدني",
+    "image": "restaurants/cuisine_23.jpg",
+    "phone": "091101010101010",
+    "address": "ود مدني، السودان",
+    "is_approved": true,
+    "is_open": true,
+    "rating": "4.0",
+    "created_at": "2026-12-27T13:09:11.279Z"
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 51,
+  "fields": {
+    "restaurant": 14,
+    "name": "فطيرة شامية بالفراخ",
+    "description": "فطيرة شامية بالفراخ من مطعم أسيل",
+    "price": "10500.00",
+    "offer_price": null,
+    "image": "items/item_51.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 52,
+  "fields": {
+    "restaurant": 14,
+    "name": "فطيرة شامية هوت دوق",
+    "description": "فطيرة شامية هوت دوق من مطعم أسيل",
+    "price": "9000.00",
+    "offer_price": null,
+    "image": "items/item_52.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 53,
+  "fields": {
+    "restaurant": 14,
+    "name": "آيس كريم",
+    "description": "آيس كريم من مطعم أسيل",
+    "price": "2400.00",
+    "offer_price": null,
+    "image": "items/item_53.jpg",
+    "category": "dessert",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 54,
+  "fields": {
+    "restaurant": 14,
+    "name": "فلافل",
+    "description": "فلافل من مطعم أسيل",
+    "price": "1500.00",
+    "offer_price": null,
+    "image": "items/item_54.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 55,
+  "fields": {
+    "restaurant": 14,
+    "name": "بطاطس",
+    "description": "بطاطس من مطعم أسيل",
+    "price": "2100.00",
+    "offer_price": null,
+    "image": "items/item_55.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 56,
+  "fields": {
+    "restaurant": 15,
+    "name": "كرسبي عادي",
+    "description": "كرسبي عادي من مطعم هيما كرسبي",
+    "price": "7500.00",
+    "offer_price": null,
+    "image": "items/item_56.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 57,
+  "fields": {
+    "restaurant": 15,
+    "name": "كرسبي جامبو",
+    "description": "كرسبي جامبو من مطعم هيما كرسبي",
+    "price": "12000.00",
+    "offer_price": null,
+    "image": "items/item_57.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 58,
+  "fields": {
+    "restaurant": 15,
+    "name": "زنجر عادي",
+    "description": "زنجر عادي من مطعم هيما كرسبي",
+    "price": "6000.00",
+    "offer_price": "4500.00",
+    "image": "items/item_58.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 59,
+  "fields": {
+    "restaurant": 15,
+    "name": "زنجر جامبو",
+    "description": "زنجر جامبو من مطعم هيما كرسبي",
+    "price": "10500.00",
+    "offer_price": null,
+    "image": "items/item_59.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 60,
+  "fields": {
+    "restaurant": 15,
+    "name": "وجبة دجاج (10 قطع)",
+    "description": "وجبة دجاج (10 قطع) من مطعم هيما كرسبي",
+    "price": "15000.00",
+    "offer_price": null,
+    "image": "items/item_60.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 61,
+  "fields": {
+    "restaurant": 16,
+    "name": "بيتزا هوت دوق",
+    "description": "بيتزا هوت دوق من مطعم واو بيتزا",
+    "price": "13500.00",
+    "offer_price": null,
+    "image": "items/item_61.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 62,
+  "fields": {
+    "restaurant": 16,
+    "name": "بيتزا فراخ",
+    "description": "بيتزا فراخ من مطعم واو بيتزا",
+    "price": "12000.00",
+    "offer_price": null,
+    "image": "items/item_62.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 63,
+  "fields": {
+    "restaurant": 16,
+    "name": "بيتزا مارتديلا",
+    "description": "بيتزا مارتديلا من مطعم واو بيتزا",
+    "price": "15000.00",
+    "offer_price": null,
+    "image": "items/item_63.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 64,
+  "fields": {
+    "restaurant": 16,
+    "name": "بيتزا مارغريتا",
+    "description": "بيتزا مارغريتا من مطعم واو بيتزا",
+    "price": "10500.00",
+    "offer_price": null,
+    "image": "items/item_64.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 65,
+  "fields": {
+    "restaurant": 16,
+    "name": "بيتزا مشكلة",
+    "description": "بيتزا مشكلة من مطعم واو بيتزا",
+    "price": "18000.00",
+    "offer_price": null,
+    "image": "items/item_65.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 66,
+  "fields": {
+    "restaurant": 17,
+    "name": "ساندويتش ماكس تشكن برقر",
+    "description": "ساندويتش ماكس تشكن برقر من مطعم كتاكي",
+    "price": "9000.00",
+    "offer_price": null,
+    "image": "items/item_66.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 67,
+  "fields": {
+    "restaurant": 17,
+    "name": "سوبريم",
+    "description": "سوبريم من مطعم كتاكي",
+    "price": "10500.00",
+    "offer_price": null,
+    "image": "items/item_67.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 68,
+  "fields": {
+    "restaurant": 17,
+    "name": "وجبة أطفال",
+    "description": "وجبة أطفال من مطعم كتاكي",
+    "price": "7500.00",
+    "offer_price": "5625.00",
+    "image": "items/item_68.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 69,
+  "fields": {
+    "restaurant": 17,
+    "name": "عصير فراولة بالحليب",
+    "description": "عصير فراولة بالحليب من مطعم كتاكي",
+    "price": "3600.00",
+    "offer_price": null,
+    "image": "items/item_69.jpg",
+    "category": "drink",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 70,
+  "fields": {
+    "restaurant": 17,
+    "name": "آيس كوفي",
+    "description": "آيس كوفي من مطعم كتاكي",
+    "price": "3000.00",
+    "offer_price": null,
+    "image": "items/item_70.jpg",
+    "category": "drink",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 71,
+  "fields": {
+    "restaurant": 18,
+    "name": "شاورما عادي",
+    "description": "شاورما عادي من مطعم شاورما دونا",
+    "price": "4500.00",
+    "offer_price": "3375.00",
+    "image": "items/item_71.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 72,
+  "fields": {
+    "restaurant": 18,
+    "name": "شاورما جامبو",
+    "description": "شاورما جامبو من مطعم شاورما دونا",
+    "price": "7500.00",
+    "offer_price": null,
+    "image": "items/item_72.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 73,
+  "fields": {
+    "restaurant": 18,
+    "name": "شاورما عربي",
+    "description": "شاورما عربي من مطعم شاورما دونا",
+    "price": "6000.00",
+    "offer_price": null,
+    "image": "items/item_73.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 74,
+  "fields": {
+    "restaurant": 18,
+    "name": "كرسبي جامبو",
+    "description": "كرسبي جامبو من مطعم شاورما دونا",
+    "price": "12000.00",
+    "offer_price": null,
+    "image": "items/item_74.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 75,
+  "fields": {
+    "restaurant": 18,
+    "name": "كرسبي عادي",
+    "description": "كرسبي عادي من مطعم شاورما دونا",
+    "price": "7500.00",
+    "offer_price": "5625.00",
+    "image": "items/item_75.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 76,
+  "fields": {
+    "restaurant": 19,
+    "name": "فاهيتا",
+    "description": "فاهيتا من مطعم بيج بوي",
+    "price": "13500.00",
+    "offer_price": "10125.00",
+    "image": "items/item_76.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 77,
+  "fields": {
+    "restaurant": 19,
+    "name": "شيش طاووق",
+    "description": "شيش طاووق من مطعم بيج بوي",
+    "price": "12000.00",
+    "offer_price": null,
+    "image": "items/item_77.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 78,
+  "fields": {
+    "restaurant": 19,
+    "name": "كباب",
+    "description": "كباب من مطعم بيج بوي",
+    "price": "15000.00",
+    "offer_price": null,
+    "image": "items/item_78.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 79,
+  "fields": {
+    "restaurant": 19,
+    "name": "كفته",
+    "description": "كفته من مطعم بيج بوي",
+    "price": "13500.00",
+    "offer_price": null,
+    "image": "items/item_79.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 80,
+  "fields": {
+    "restaurant": 19,
+    "name": "دجاج مشوي",
+    "description": "دجاج مشوي من مطعم بيج بوي",
+    "price": "16500.00",
+    "offer_price": null,
+    "image": "items/item_80.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 81,
+  "fields": {
+    "restaurant": 20,
+    "name": "برقر باربيكيو",
+    "description": "برقر باربيكيو من مطعم دكتور برقر",
+    "price": "10500.00",
+    "offer_price": null,
+    "image": "items/item_81.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 82,
+  "fields": {
+    "restaurant": 20,
+    "name": "برقر كلاسيك",
+    "description": "برقر كلاسيك من مطعم دكتور برقر",
+    "price": "9000.00",
+    "offer_price": null,
+    "image": "items/item_82.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 83,
+  "fields": {
+    "restaurant": 20,
+    "name": "برقر هلابينو",
+    "description": "برقر هلابينو من مطعم دكتور برقر",
+    "price": "12000.00",
+    "offer_price": null,
+    "image": "items/item_83.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 84,
+  "fields": {
+    "restaurant": 20,
+    "name": "برقر سبيشل",
+    "description": "برقر سبيشل من مطعم دكتور برقر",
+    "price": "13500.00",
+    "offer_price": null,
+    "image": "items/item_84.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 85,
+  "fields": {
+    "restaurant": 20,
+    "name": "برقر تربل",
+    "description": "برقر تربل من مطعم دكتور برقر",
+    "price": "15000.00",
+    "offer_price": null,
+    "image": "items/item_85.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 86,
+  "fields": {
+    "restaurant": 21,
+    "name": "كرسبي رول",
+    "description": "كرسبي رول من مطعم مايسترو",
+    "price": "9000.00",
+    "offer_price": "6750.00",
+    "image": "items/item_86.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 87,
+  "fields": {
+    "restaurant": 21,
+    "name": "هوت دوق رول",
+    "description": "هوت دوق رول من مطعم مايسترو",
+    "price": "7500.00",
+    "offer_price": "5625.00",
+    "image": "items/item_87.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 88,
+  "fields": {
+    "restaurant": 21,
+    "name": "مارتيدلا رول",
+    "description": "مارتيدلا رول من مطعم مايسترو",
+    "price": "10500.00",
+    "offer_price": null,
+    "image": "items/item_88.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 89,
+  "fields": {
+    "restaurant": 21,
+    "name": "برجر مايسترو",
+    "description": "برجر مايسترو من مطعم مايسترو",
+    "price": "12000.00",
+    "offer_price": null,
+    "image": "items/item_89.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 90,
+  "fields": {
+    "restaurant": 21,
+    "name": "بيتزا مايسترو",
+    "description": "بيتزا مايسترو من مطعم مايسترو",
+    "price": "13500.00",
+    "offer_price": null,
+    "image": "items/item_90.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 91,
+  "fields": {
+    "restaurant": 22,
+    "name": "فراولة بالحليب",
+    "description": "فراولة بالحليب من عصائر شلتوت",
+    "price": "3600.00",
+    "offer_price": null,
+    "image": "items/item_91.jpg",
+    "category": "drink",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 92,
+  "fields": {
+    "restaurant": 22,
+    "name": "منقة بالحليب",
+    "description": "منقة بالحليب من عصائر شلتوت",
+    "price": "3000.00",
+    "offer_price": null,
+    "image": "items/item_92.jpg",
+    "category": "drink",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 93,
+  "fields": {
+    "restaurant": 22,
+    "name": "ليمون بالنعناع",
+    "description": "ليمون بالنعناع من عصائر شلتوت",
+    "price": "2400.00",
+    "offer_price": null,
+    "image": "items/item_93.jpg",
+    "category": "drink",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 94,
+  "fields": {
+    "restaurant": 22,
+    "name": "آيس كوفي",
+    "description": "آيس كوفي من عصائر شلتوت",
+    "price": "3000.00",
+    "offer_price": null,
+    "image": "items/item_94.jpg",
+    "category": "drink",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 95,
+  "fields": {
+    "restaurant": 22,
+    "name": "تشيز كيك",
+    "description": "تشيز كيك من عصائر شلتوت",
+    "price": "7500.00",
+    "offer_price": null,
+    "image": "items/item_95.jpg",
+    "category": "dessert",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 96,
+  "fields": {
+    "restaurant": 23,
+    "name": "فتة فول",
+    "description": "فتة فول من مطعم دكتور فول",
+    "price": "4500.00",
+    "offer_price": null,
+    "image": "items/item_96.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 97,
+  "fields": {
+    "restaurant": 23,
+    "name": "كوارع",
+    "description": "كوارع من مطعم دكتور فول",
+    "price": "9000.00",
+    "offer_price": null,
+    "image": "items/item_97.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 98,
+  "fields": {
+    "restaurant": 23,
+    "name": "شية",
+    "description": "شية من مطعم دكتور فول",
+    "price": "6000.00",
+    "offer_price": null,
+    "image": "items/item_98.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 99,
+  "fields": {
+    "restaurant": 23,
+    "name": "عدس",
+    "description": "عدس من مطعم دكتور فول",
+    "price": "3000.00",
+    "offer_price": null,
+    "image": "items/item_99.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.menuitem",
+  "pk": 100,
+  "fields": {
+    "restaurant": 23,
+    "name": "سلطة",
+    "description": "سلطة من مطعم دكتور فول",
+    "price": "2400.00",
+    "offer_price": "1800.00",
+    "image": "items/item_100.jpg",
+    "category": "meal",
+    "is_available": true
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "Abc123_"
+    ],
+    "name": "azooz ahmed mohammed",
+    "phone": "0123123123",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-27T11:29:08.699Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "_1Bob"
+    ],
+    "name": "بهاء الدين حمودي",
+    "phone": "0123654987",
+    "vehicle_type": "car",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-27T12:52:04.711Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "Abas123@"
+    ],
+    "name": "عباس محمد مكنه",
+    "phone": "٠١٢٦٠٦٤٨٦٢٦",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-27T15:54:21.066Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "name": "بهاء الدين حمودي",
+    "phone": "0114569666",
+    "vehicle_type": "car",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-28T14:21:34.147Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "Ali"
+    ],
+    "name": "بهاء الدين حمود ي",
+    "phone": "0114569666",
+    "vehicle_type": "car",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-28T14:41:26.546Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "Hassan"
+    ],
+    "name": "Hassan",
+    "phone": "0126908149",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T09:06:24.091Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "Hasko"
+    ],
+    "name": "Hassan",
+    "phone": "0126908149",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T09:07:01.979Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "Hasko1"
+    ],
+    "name": "Hassan",
+    "phone": "0126908149",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T09:07:35.869Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "حسن"
+    ],
+    "name": "Hassan1234@",
+    "phone": "0114569666",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T09:24:57.971Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "علاوي"
+    ],
+    "name": "Hasko",
+    "phone": "0991924424",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T12:12:03.938Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "@ahmed123"
+    ],
+    "name": "Hasko",
+    "phone": "0991924424",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T12:13:50.625Z"
+  }
+},
+{
+  "model": "food.rider",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "Alawy123@"
+    ],
+    "name": "San",
+    "phone": "0987654321",
+    "vehicle_type": "motorcycle",
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-12-29T12:26:57.087Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 2,
+  "fields": {
+    "customer_name": "alaa aldin",
+    "customer_phone": "0987654321",
+    "address": "الجزيرة المكي",
+    "restaurant": 17,
+    "rider": 4,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "3600.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-27T13:13:58.513Z",
+    "updated_at": "2026-12-27T15:55:12.416Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 3,
+  "fields": {
+    "customer_name": "alaa aldin",
+    "customer_phone": "0987654321",
+    "address": "الجزيرة المكي",
+    "restaurant": 19,
+    "rider": 4,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "12000.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-27T13:13:58.766Z",
+    "updated_at": "2026-12-27T15:55:11.617Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 4,
+  "fields": {
+    "customer_name": "بهو",
+    "customer_phone": "0912345678",
+    "address": "المريح مول",
+    "restaurant": 14,
+    "rider": 4,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "12600.00",
+    "delivery_fee": "500.00",
+    "notes": "بي سرعة",
+    "created_at": "2026-12-27T15:52:09.639Z",
+    "updated_at": "2026-12-27T15:55:10.782Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 5,
+  "fields": {
+    "customer_name": "رىبب",
+    "customer_phone": "353212",
+    "address": "الجزيرة المكي",
+    "restaurant": 15,
+    "rider": 6,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "25500.00",
+    "delivery_fee": "500.00",
+    "notes": "الا",
+    "created_at": "2026-12-28T13:52:16.650Z",
+    "updated_at": "2026-12-28T14:41:39.274Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 6,
+  "fields": {
+    "customer_name": "رىبب",
+    "customer_phone": "353212",
+    "address": "ىىىىى",
+    "restaurant": 16,
+    "rider": 6,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "13500.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-28T14:13:00.796Z",
+    "updated_at": "2026-12-28T14:41:38.115Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 7,
+  "fields": {
+    "customer_name": "رىبب",
+    "customer_phone": "353212",
+    "address": "الجزيرة المكي",
+    "restaurant": 14,
+    "rider": 12,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "9000.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-28T14:14:24.334Z",
+    "updated_at": "2026-12-29T12:14:10.168Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 8,
+  "fields": {
+    "customer_name": "محمد الخير",
+    "customer_phone": "0123654987",
+    "address": "الجزيرة المكي",
+    "restaurant": 14,
+    "rider": 5,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "2400.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-28T14:17:55.151Z",
+    "updated_at": "2026-12-28T14:21:48.436Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 9,
+  "fields": {
+    "customer_name": "محمد الخير",
+    "customer_phone": "0123654987",
+    "address": "الجزيرة المكي",
+    "restaurant": 14,
+    "rider": 5,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "9000.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-28T14:22:43.534Z",
+    "updated_at": "2026-12-28T14:23:04.834Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 10,
+  "fields": {
+    "customer_name": "محمد الخير",
+    "customer_phone": "0123654987",
+    "address": "الجزيرة المكي",
+    "restaurant": 14,
+    "rider": 5,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "9000.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-28T14:26:39.503Z",
+    "updated_at": "2026-12-28T14:33:10.297Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 11,
+  "fields": {
+    "customer_name": "حسن بابكر",
+    "customer_phone": "0126908149",
+    "address": "الزمالك",
+    "restaurant": 22,
+    "rider": 6,
+    "status": "out_for_delivery",
+    "payment_method": "cash",
+    "total": "6600.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-28T14:38:03.793Z",
+    "updated_at": "2026-12-28T14:41:34.446Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 12,
+  "fields": {
+    "customer_name": "alaa aldin",
+    "customer_phone": "0987654321",
+    "address": "الزمالك",
+    "restaurant": 20,
+    "rider": 3,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "18000.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T08:07:57.828Z",
+    "updated_at": "2026-12-29T08:13:52.138Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 13,
+  "fields": {
+    "customer_name": "Hssssn",
+    "customer_phone": "0991924424",
+    "address": "Madani",
+    "restaurant": 14,
+    "rider": 10,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "33900.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T09:19:39.895Z",
+    "updated_at": "2026-12-29T09:27:10.957Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 14,
+  "fields": {
+    "customer_name": "Hssssn",
+    "customer_phone": "0991924424",
+    "address": "Madani",
+    "restaurant": 22,
+    "rider": 10,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "6600.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T09:19:39.992Z",
+    "updated_at": "2026-12-29T09:25:45.790Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 15,
+  "fields": {
+    "customer_name": "حسن",
+    "customer_phone": "٠٩٨٧٦٥٤٣١",
+    "address": "مناقل",
+    "restaurant": 22,
+    "rider": 10,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "11100.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T09:26:36.728Z",
+    "updated_at": "2026-12-29T09:27:09.684Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 16,
+  "fields": {
+    "customer_name": "Hassskm",
+    "customer_phone": "0987654321",
+    "address": "Jjg",
+    "restaurant": 22,
+    "rider": 12,
+    "status": "out_for_delivery",
+    "payment_method": "online",
+    "total": "7200.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T12:08:55.933Z",
+    "updated_at": "2026-12-29T12:14:11.029Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 17,
+  "fields": {
+    "customer_name": "Hassskm",
+    "customer_phone": "0987654321",
+    "address": "Jjg",
+    "restaurant": 17,
+    "rider": 12,
+    "status": "delivered",
+    "payment_method": "online",
+    "total": "19500.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T12:08:55.978Z",
+    "updated_at": "2026-12-29T12:14:13.609Z"
+  }
+},
+{
+  "model": "food.order",
+  "pk": 18,
+  "fields": {
+    "customer_name": "Hasko",
+    "customer_phone": "09924424",
+    "address": "مدني",
+    "restaurant": 22,
+    "rider": 13,
+    "status": "delivered",
+    "payment_method": "cash",
+    "total": "15900.00",
+    "delivery_fee": "500.00",
+    "notes": "",
+    "created_at": "2026-12-29T12:15:50.141Z",
+    "updated_at": "2026-12-29T12:27:09.107Z"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "menu_item": 69,
+    "quantity": 1,
+    "unit_price": "3600.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "menu_item": 77,
+    "quantity": 1,
+    "unit_price": "12000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 4,
+    "menu_item": 55,
+    "quantity": 1,
+    "unit_price": "2100.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 5,
+  "fields": {
+    "order": 4,
+    "menu_item": 51,
+    "quantity": 1,
+    "unit_price": "10500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 6,
+  "fields": {
+    "order": 5,
+    "menu_item": 59,
+    "quantity": 1,
+    "unit_price": "10500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 7,
+  "fields": {
+    "order": 5,
+    "menu_item": 60,
+    "quantity": 1,
+    "unit_price": "15000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 8,
+  "fields": {
+    "order": 6,
+    "menu_item": 61,
+    "quantity": 1,
+    "unit_price": "13500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 9,
+  "fields": {
+    "order": 7,
+    "menu_item": 52,
+    "quantity": 1,
+    "unit_price": "9000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 10,
+  "fields": {
+    "order": 8,
+    "menu_item": 53,
+    "quantity": 1,
+    "unit_price": "2400.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 11,
+  "fields": {
+    "order": 9,
+    "menu_item": 52,
+    "quantity": 1,
+    "unit_price": "9000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 12,
+  "fields": {
+    "order": 10,
+    "menu_item": 52,
+    "quantity": 1,
+    "unit_price": "9000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 13,
+  "fields": {
+    "order": 11,
+    "menu_item": 91,
+    "quantity": 1,
+    "unit_price": "3600.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 14,
+  "fields": {
+    "order": 11,
+    "menu_item": 94,
+    "quantity": 1,
+    "unit_price": "3000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 15,
+  "fields": {
+    "order": 12,
+    "menu_item": 82,
+    "quantity": 2,
+    "unit_price": "9000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 16,
+  "fields": {
+    "order": 13,
+    "menu_item": 53,
+    "quantity": 1,
+    "unit_price": "2400.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 17,
+  "fields": {
+    "order": 13,
+    "menu_item": 51,
+    "quantity": 2,
+    "unit_price": "10500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 18,
+  "fields": {
+    "order": 13,
+    "menu_item": 54,
+    "quantity": 1,
+    "unit_price": "1500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 19,
+  "fields": {
+    "order": 13,
+    "menu_item": 52,
+    "quantity": 1,
+    "unit_price": "9000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 20,
+  "fields": {
+    "order": 14,
+    "menu_item": 91,
+    "quantity": 1,
+    "unit_price": "3600.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 21,
+  "fields": {
+    "order": 14,
+    "menu_item": 92,
+    "quantity": 1,
+    "unit_price": "3000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 22,
+  "fields": {
+    "order": 15,
+    "menu_item": 91,
+    "quantity": 1,
+    "unit_price": "3600.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 23,
+  "fields": {
+    "order": 15,
+    "menu_item": 95,
+    "quantity": 1,
+    "unit_price": "7500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 24,
+  "fields": {
+    "order": 16,
+    "menu_item": 91,
+    "quantity": 2,
+    "unit_price": "3600.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 25,
+  "fields": {
+    "order": 17,
+    "menu_item": 66,
+    "quantity": 1,
+    "unit_price": "9000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 26,
+  "fields": {
+    "order": 17,
+    "menu_item": 67,
+    "quantity": 1,
+    "unit_price": "10500.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 27,
+  "fields": {
+    "order": 18,
+    "menu_item": 93,
+    "quantity": 1,
+    "unit_price": "2400.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 28,
+  "fields": {
+    "order": 18,
+    "menu_item": 94,
+    "quantity": 2,
+    "unit_price": "3000.00"
+  }
+},
+{
+  "model": "food.orderitem",
+  "pk": 29,
+  "fields": {
+    "order": 18,
+    "menu_item": 95,
+    "quantity": 1,
+    "unit_price": "7500.00"
+  }
+}
+]
