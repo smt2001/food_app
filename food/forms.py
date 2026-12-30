@@ -17,6 +17,9 @@ class BootstrapMixin:
 
 
 class RiderRegistrationForm(BootstrapMixin, UserCreationForm):
+    username = forms.CharField(
+        label='اسم المستخدم', max_length=150,
+        help_text='بدون مسافات — مسموح: حروف عربية/إنجليزية، أرقام، والرموز @ . / + - _')
     name = forms.CharField(label='الاسم الكامل', max_length=150)
     phone = forms.CharField(label='رقم الهاتف', max_length=20)
     vehicle_type = forms.ChoiceField(label='نوع المركبة', choices=Rider.VEHICLE_CHOICES)

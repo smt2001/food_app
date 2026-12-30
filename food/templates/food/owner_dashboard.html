@@ -80,14 +80,20 @@
 <script>
 (function () {
     var url = "{% url 'food:owner_counts' %}";
-    var last = null;
+    var prev = null;
     setInterval(function () {
         fetch(url).then(function (r) { return r.json(); }).then(function (d) {
-            var key = d.total + ':' + d.pending + ':' + d.delivered + ':' + d.active;
-            if (last === null) { last = key; return; }
-            if (key !== last) location.reload();
+            if (prev === null) { prev = d; return; }
+            if (d.total > prev.total) {
+                notifyNew('طلب جديد! الزبون ينتظرك');
+            }
+            if (d.total !== prev.total || d.pending !== prev.pending ||
+                d.delivered !== prev.delivered || d.active !== prev.active) {
+                setTimeout(function () { location.reload(); }, 2500);
+            }
+            prev = d;
         }).catch(function () {});
-    }, 8000);
+    }, 6000);
 })();
 </script>
 {% endblock %}

@@ -72,14 +72,19 @@
 <script>
 (function () {
     var url = "{% url 'food:rider_counts' %}";
-    var last = null;
+    var prev = null;
     setInterval(function () {
         fetch(url).then(function (r) { return r.json(); }).then(function (d) {
-            var key = d.available + ':' + d.active;
-            if (last === null) { last = key; return; }
-            if (key !== last) location.reload();
+            if (prev === null) { prev = d; return; }
+            if (d.available > prev.available && d.available > 0) {
+                notifyNew('طلب جديد متاح! لديك ' + d.available + ' طلب');
+            }
+            if (d.available !== prev.available || d.active !== prev.active) {
+                setTimeout(function () { location.reload(); }, 2500);
+            }
+            prev = d;
         }).catch(function () {});
-    }, 8000);
+    }, 6000);
 })();
 </script>
 {% endblock %}

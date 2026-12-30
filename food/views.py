@@ -1,4 +1,5 @@
 from django.shortcuts import render, redirect, get_object_or_404
+from django.db import IntegrityError
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
 from django.contrib import messages
@@ -185,16 +186,20 @@ def rider_register(request):
     if request.method == 'POST':
         form = RiderRegistrationForm(request.POST)
         if form.is_valid():
-            user = form.save()
-            Rider.objects.create(
-                user=user,
-                name=form.cleaned_data['name'],
-                phone=form.cleaned_data['phone'],
-                vehicle_type=form.cleaned_data['vehicle_type'],
-            )
-            login(request, user)
-            messages.success(request, 'تم تسجيلك كسائق توصيل بنجاح!')
-            return redirect('food:rider_dashboard')
+            try:
+                user = form.save()
+            except IntegrityError:
+                form.add_error('username', 'اسم المستخدم هذا مستخدم بالفعل، اختر اسماً آخر')
+            else:
+                Rider.objects.create(
+                    user=user,
+                    name=form.cleaned_data['name'],
+                    phone=form.cleaned_data['phone'],
+                    vehicle_type=form.cleaned_data['vehicle_type'],
+                )
+                login(request, user)
+                messages.success(request, 'تم تسجيلك كسائق توصيل بنجاح!')
+                return redirect('food:rider_dashboard')
     else:
         form = RiderRegistrationForm()
     return render(request, 'food/rider_register.html', {'form': form})

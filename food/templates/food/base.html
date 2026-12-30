@@ -52,8 +52,9 @@
 <body>
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm" style="background: linear-gradient(135deg, #2b2d42, #40456e); z-index:1020;">
     <div class="container">
-        <a class="navbar-brand" href="{% url 'food:home' %}">
-            <i class="bi bi-bicycle"></i> توصيلنا
+        <a class="navbar-brand d-flex align-items-center gap-2" href="{% url 'food:home' %}">
+            <img src="{% static 'food/icons/icon-192.png' %}" alt="توصيلنا" width="38" height="38" style="border-radius:.5rem;">
+            توصيلنا
         </a>
         <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
             <span class="navbar-toggler-icon"></span>
@@ -120,6 +121,25 @@ if ('serviceWorker' in navigator) {
 document.querySelectorAll('.toast').forEach(function(t){
     new bootstrap.Toast(t, {delay: 3500}).show();
 });
+// تنبيه صوتي + رسالة منبثقة عند وجود جديد
+window.notifyNew = function (msg) {
+    try {
+        var ctx = new (window.AudioContext || window.webkitAudioContext)();
+        [880, 1100].forEach(function (f, i) {
+            var o = ctx.createOscillator(), g = ctx.createGain();
+            o.connect(g); g.connect(ctx.destination);
+            o.frequency.value = f; g.gain.value = 0.25;
+            o.start(ctx.currentTime + i * 0.18);
+            o.stop(ctx.currentTime + i * 0.18 + 0.15);
+        });
+    } catch (e) {}
+    var d = document.createElement('div');
+    d.className = 'alert alert-success text-center fw-bold';
+    d.style.cssText = 'position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9999;min-width:280px;box-shadow:0 4px 15px rgba(0,0,0,.3)';
+    d.innerHTML = '<i class="bi bi-bell-fill"></i> ' + msg;
+    document.body.appendChild(d);
+    setTimeout(function () { d.remove(); }, 5000);
+};
 </script>
 </body>
 </html>

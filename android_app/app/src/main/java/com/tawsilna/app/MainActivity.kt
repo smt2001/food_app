@@ -17,9 +17,10 @@ class MainActivity : AppCompatActivity() {
     companion object {
         // جرّب كل عنوان بالترتيب لحد ما يلاقي السيرفر
         private val SERVER_URLS = listOf(
-            "https://tawsilna.onrender.com/",
             "http://172.20.10.11:8002/",
+            "http://172.20.10.5:8002/",
             "http://172.20.10.2:8002/",
+            "https://tawsilna.onrender.com/",
             "http://192.168.137.1:8002/",
             "http://10.0.2.2:8002/"
         )
