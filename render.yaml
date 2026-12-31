@@ -4,7 +4,7 @@ services:
     env: python
     plan: free
     buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
-    startCommand: python manage.py migrate --noinput && (python manage.py loaddata data.json --noinput || echo "loaddata skipped/failed") && gunicorn food_delivery.wsgi
+    startCommand: python manage.py migrate --noinput; python manage.py loaddata data.json --noinput; gunicorn food_delivery.wsgi
     envVars:
       - key: SECRET_KEY
         generateValue: true
