@@ -1,9 +1,11 @@
 ﻿{% extends 'food/base.html' %}
+{% load static %}
 {% block title %}توصيلنا — اطلب من أحلى المطاعم{% endblock %}
 {% block content %}
 <div class="hero">
     <div class="container text-center">
-        <h1 class="mb-3"><i class="bi bi-bicycle"></i> اطلب من أحلى المطاعم في ود مدني</h1>
+        <img src="{% static 'food/icons/icon-192.png' %}" alt="توصيلنا" width="72" height="72" class="mb-3" style="border-radius:1.2rem;box-shadow:0 8px 24px rgba(0,0,0,.2);">
+        <h1 class="mb-3">اطلب من أحلى المطاعم في ود مدني</h1>
         <p class="lead mb-4">فطائر، برقر، بيتزا، شاورما وأكثر — يوصلك لباب بيتك</p>
         <form method="get" class="search-box mx-auto d-flex">
             <input type="text" name="q" class="form-control" placeholder="ابحث عن مطعم..." value="{{ query }}">
@@ -12,8 +14,31 @@
     </div>
 </div>
 
+<div class="container" style="margin-top:-2.2rem; position:relative; z-index:5;">
+    <div class="row g-3 justify-content-center">
+        <div class="col-4" style="max-width:220px;">
+            <div class="stat-chip text-center">
+                <i class="bi bi-shop"></i>
+                <div><strong>{{ stats.restaurants }}</strong><span>مطعم</span></div>
+            </div>
+        </div>
+        <div class="col-4" style="max-width:220px;">
+            <div class="stat-chip text-center">
+                <i class="bi bi-egg-fried"></i>
+                <div><strong>{{ stats.items }}</strong><span>صنف</span></div>
+            </div>
+        </div>
+        <div class="col-4" style="max-width:220px;">
+            <div class="stat-chip text-center">
+                <i class="bi bi-star-fill"></i>
+                <div><strong>{{ stats.avg }}</strong><span>متوسط التقييم</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
 <div class="container py-5">
-    <h3 class="mb-4 fw-bold"><i class="bi bi-shop"></i> المطاعم المتاحة</h3>
+    <h3 class="mb-4 fw-bold section-title"><i class="bi bi-shop"></i> المطاعم المتاحة</h3>
     <div class="row g-4">
         {% for r in restaurants %}
         <div class="col-md-4 col-sm-6">

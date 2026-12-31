@@ -4,7 +4,7 @@ from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
 from django.contrib import messages
 from django.contrib.auth.models import User
-from django.db.models import Sum, F
+from django.db.models import Sum, F, Avg
 
 from .models import Restaurant, MenuItem, Rider, Order, OrderItem
 from .forms import (RiderRegistrationForm, RestaurantRegistrationForm,
@@ -18,7 +18,12 @@ def home(request):
     query = request.GET.get('q', '').strip()
     if query:
         restaurants = restaurants.filter(name__icontains=query)
-    return render(request, 'food/home.html', {'restaurants': restaurants, 'query': query})
+    stats = {
+        'restaurants': restaurants.count(),
+        'items': MenuItem.objects.filter(is_available=True, restaurant__in=restaurants).count(),
+        'avg': round(restaurants.aggregate(a=Avg('rating'))['a'] or 0, 1),
+    }
+    return render(request, 'food/home.html', {'restaurants': restaurants, 'query': query, 'stats': stats})
 
 
 def restaurant_detail(request, pk):

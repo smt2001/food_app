@@ -30,7 +30,7 @@
         </div>
     </div>
 
-    <h4 class="fw-bold mb-3"><i class="bi bi-list-ul"></i> المنيو</h4>
+    <h4 class="fw-bold mb-3 section-title"><i class="bi bi-list-ul"></i> المنيو</h4>
     <div class="row g-3">
         {% for item in items %}
         <div class="col-md-4 col-sm-6">
@@ -45,7 +45,7 @@
                             {% if item.offer_price %}
                             <span class="price fs-6">{{ item.offer_price }} ج.س</span>
                             <small class="text-muted text-decoration-line-through">{{ item.price }}</small>
-                            <span class="badge bg-danger">خصم {{ item.discount_percent }}%</span>
+                            <span class="badge bg-danger offer-badge">خصم {{ item.discount_percent }}%</span>
                             {% else %}
                             <span class="price">{{ item.price }} ج.س</span>
                             {% endif %}
